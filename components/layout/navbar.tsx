@@ -7,11 +7,11 @@ export default function Navbar() {
         Workout Log
       </Link>
       <div className="flex items-center gap-4">
-        <Link href="/workouts" className="hover:underline">
-          Workouts
+        <Link href="/login" className="hover:underline">
+          Login
         </Link>
-        <Link href="/summary" className="hover:underline">
-          Summary
+        <Link href="/register" className="hover:underline">
+          Register
         </Link>
       </div>
     </nav>
