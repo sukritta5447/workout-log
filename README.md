@@ -8,8 +8,7 @@ A small workout tracker built with Next.js (App Router), React, TypeScript and T
 
 - **Home** (`/`) – welcome page with a summary dashboard (total workouts, total duration, total calories burned).
 - **Add log** (`/new-log`) – form for exercise (running, cycling, swimming), duration in minutes and calories burned.
-- **Register** (`/register`) – username / email / password form using [react-hook-form](https://react-hook-form.com/).
-- **Login** (`/login`) – placeholder page.
+- **Register** (`/register`) and **Login** (`/login`) – placeholder pages, not built yet.
 
 ## Getting started
 
@@ -35,10 +34,9 @@ Open [http://localhost:3000](http://localhost:3000).
 app/
   page.tsx              Home + summary dashboard
   new-log/              Add-log page
-  (auth)/register/      Register page
+  (auth)/register/      Register page (empty)
   (auth)/login/         Login page (empty)
 components/
-  auth/                 Register form
   layout/               Navbar
   new-log/              Add-log form
   summary/              Summary dashboard
@@ -49,16 +47,15 @@ components/
 
 - The add-log form only `console.log`s its values; workouts are not stored.
 - The summary dashboard always shows `0` (hard-coded state).
-- The register form posts to `/api/register`, which does not exist yet, and has no validation.
-- The login page is empty.
+- The register and login pages are empty.
 
 ## Roadmap
 
 - [ ] Persist workouts (database or API routes)
 - [ ] Feed real totals into the summary dashboard
-- [ ] Add `/api/register`, form validation and login
+- [ ] Build the register and login pages and the auth API
 - [ ] Workout history list
 
 ## Tech stack
 
-Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · react-hook-form
+Next.js 16 · React 19 · TypeScript · Tailwind CSS 4
